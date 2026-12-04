@@ -36,6 +36,16 @@ const projects = [
     technologies: ["MySQL", "SQL"],
     status: "COMPLETED COURSEWORK",
   },
+  {
+    number: "04",
+    title: "Student Roster Management System",
+    category: "JAVA DEVELOPMENT",
+    description:
+      "A Java console application demonstrating object-oriented programming and student record management. Supports adding and removing students, calculating grade averages, and validating email addresses.",
+    technologies: ["Java", "OOP", "ArrayList"],
+    status: "COMPLETED PROJECT",
+    github: "https://github.com/18jrob/java-student-roster",
+  },
 ];
 ---
 
@@ -204,6 +214,17 @@ const projects = [
 
               <div class="project-footer">
                 <span>{project.status}</span>
+
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-github"
+                  >
+                    View Source ↗
+                  </a>
+                )}
               </div>
             </article>
           ))}
@@ -664,6 +685,26 @@ const projects = [
     font-size: 9px;
     letter-spacing: 1px;
   }
+
+  .project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-github {
+  color: #75aaff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+
+.project-github:hover {
+  color: #ffffff;
+}
 
   .skills-grid {
     display: grid;
