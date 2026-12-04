@@ -15,6 +15,7 @@ const projects = [
     category: "FULL-STACK DEVELOPMENT",
     description:
       "A guided academic project featuring an Angular frontend and Spring Boot backend. Includes product browsing, shopping cart functionality, and checkout workflows.",
+    technologies: ["Angular", "TypeScript", "Java", "Spring Boot"],
     status: "GUIDED COURSEWORK",
   },
   {
@@ -23,6 +24,7 @@ const projects = [
     category: "PYTHON DEVELOPMENT",
     description:
       "A programming exercise focused on variables, conditional logic, user input, and implementing game functionality using Python.",
+    technologies: ["Python"],
     status: "COMPLETED COURSEWORK",
   },
   {
@@ -31,6 +33,7 @@ const projects = [
     category: "DATABASES / SQL",
     description:
       "Database coursework involving relational table design, primary and foreign keys, SQL queries, and relationships between entities using MySQL.",
+    technologies: ["MySQL", "SQL"],
     status: "COMPLETED COURSEWORK",
   },
 ];
@@ -173,9 +176,9 @@ const projects = [
       <section class="section" id="projects">
         <div class="section-heading">
           <span class="section-label">02 / SELECTED WORK</span>
-          <h2>Things I'm working on.</h2>
+          <h2>Selected Projects & Coursework.</h2>
           <p class="section-subtitle">
-            A growing collection of projects and technical experiments.
+            A collection of projects, coursework, and hands-on development experience.
           </p>
         </div>
 
@@ -192,6 +195,12 @@ const projects = [
               <h3>{project.title}</h3>
 
               <p>{project.description}</p>
+
+              <div class="project-techs">
+                {project.technologies.map((technology) => (
+                  <span class="tech-tag">{technology}</span>
+                ))}
+              </div>
 
               <div class="project-footer">
                 <span>{project.status}</span>
@@ -620,6 +629,32 @@ const projects = [
     color: #929eaf;
     font-size: 12px;
     line-height: 1.8;
+  }
+
+    .project-techs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .tech-tag {
+    padding: 5px 9px;
+    border: 1px solid #303e52;
+    border-radius: 5px;
+    background: #182233;
+    color: #91b8f5;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .project-footer {
+    margin-top: auto;
+    padding-top: 22px;
+    color: #75869d;
+    font-size: 9px;
+    letter-spacing: 1px;
   }
 
   .project-footer {
