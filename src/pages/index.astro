@@ -258,13 +258,20 @@ const projects = [
   </div>
 </section>
 
-      <section class="contact-section" id="contact">
-        <span class="section-label">04 / GET IN TOUCH</span>
-        <h2>Let's build something.</h2>
-        <p>
-          I'm interested in connecting with people, learning from experienced
-          developers, and exploring internship opportunities.
-        </p>
+      
+    <section class="contact-section" id="contact">
+      <span class="section-label">04 / GET IN TOUCH</span>
+      <h2>Let's build something.</h2>
+      <p>
+        I'm currently pursuing opportunities in software development
+        and looking to connect with developers, collaborate on projects,
+        and explore internship opportunities.
+      </p>
+
+      <div class="contact-links">
+        <a href="mailto:justin.rob512@gmail.com" class="button-primary">
+          Email Me ↗
+        </a>
 
         <a
           href="https://github.com/18jrob"
@@ -272,9 +279,20 @@ const projects = [
           rel="noopener noreferrer"
           class="button-primary"
         >
-          Find me on GitHub ↗
+          GitHub ↗
         </a>
-      </section>
+
+        <a
+          href="https://www.linkedin.com/in/justin-robinson-a3a953287/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="button-primary"
+        >
+          LinkedIn ↗
+        </a>
+      </div>
+    </section>
+
     </main>
 
     <footer>
@@ -679,6 +697,13 @@ const projects = [
 
     .project-grid {
       grid-template-columns: 1fr;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
     }
   }
 
