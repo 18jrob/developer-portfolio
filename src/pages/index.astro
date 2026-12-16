@@ -11,6 +11,17 @@ const skills = [
 const projects = [
   {
     number: "01",
+    title: "Device Repair & Service Tracker",
+    category: "FULL-STACK DEVELOPMENT",
+    description:
+      "A full-stack repair shop management application built with Angular, Spring Boot, and MySQL. Features customer and device management, repair ticket workflows, dashboard analytics, archiving, and a persistent repair status history system.",
+    technologies: ["Angular", "TypeScript", "Java 21", "Spring Boot", "MySQL"],
+    status: "ACTIVE DEVELOPMENT",
+    github: "https://github.com/18jrob/device-repair-service-tracker",
+  },
+
+  {
+    number: "02",
     title: "Shopping Web Application",
     category: "FULL-STACK DEVELOPMENT",
     description:
@@ -19,7 +30,7 @@ const projects = [
     status: "GUIDED COURSEWORK",
   },
   {
-    number: "02",
+    number: "03",
     title: "Python Number Guessing Game",
     category: "PYTHON DEVELOPMENT",
     description:
@@ -28,7 +39,7 @@ const projects = [
     status: "COMPLETED COURSEWORK",
   },
   {
-    number: "03",
+    number: "04",
     title: "Relational Database Development",
     category: "DATABASES / SQL",
     description:
@@ -37,7 +48,7 @@ const projects = [
     status: "COMPLETED COURSEWORK",
   },
   {
-    number: "04",
+    number: "05",
     title: "Student Roster Management System",
     category: "JAVA DEVELOPMENT",
     description:
@@ -63,13 +74,17 @@ const projects = [
 
   <body>
     <header class="navbar">
-      <a href="#" class="logo">JR<span>.</span></a>
+      <a href="#" class="logo">
+        JR<span>.</span>
+      </a>
 
       <nav>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#contact" class="nav-contact">Contact ↗</a>
+        <a href="#contact" class="nav-contact">
+          Contact ↗
+        </a>
       </nav>
     </header>
 
@@ -82,7 +97,8 @@ const projects = [
           </div>
 
           <h1>
-            Building things.<br />
+            Building things.
+            <br />
             <span>Solving problems.</span>
           </h1>
 
@@ -118,13 +134,17 @@ const projects = [
           <div class="code-window">
             <div class="window-header">
               <div class="window-dots">
-                <i></i><i></i><i></i>
+                <i></i>
+                <i></i>
+                <i></i>
               </div>
               <span>developer.js</span>
             </div>
 
             <div class="code-content">
-              <p><span class="purple">const</span> developer = {`{`}</p>
+              <p>
+                <span class="purple">const</span> developer = {`{`}
+              </p>
               <p class="indent">
                 name: <span class="green">"Justin Robinson"</span>,
               </p>
@@ -155,40 +175,41 @@ const projects = [
       </section>
 
       <section class="section" id="about">
-  <div class="section-heading">
-    <span class="section-label">01 / ABOUT ME</span>
-    <h2>A little about me.</h2>
-  </div>
+        <div class="section-heading">
+          <span class="section-label">01 / ABOUT ME</span>
+          <h2>A little about me.</h2>
+        </div>
 
-  <div class="about-content">
-    <p>
-      I'm a Computer Science student working toward a career in software
-      development. I'm building my skills through coursework and hands-on
-      projects, with a growing focus on application development and backend
-      engineering.
-    </p>
-    <p>
-      Before pursuing software development, I gained professional experience
-      in technical support, troubleshooting devices, and helping people solve
-      technology-related problems. That experience strengthened my
-      problem-solving skills and taught me to approach challenges
-      methodically.
-    </p>
-    <p>
-      I'm particularly interested in software engineering, web development,
-      databases, and understanding how applications work behind the scenes.
-      This portfolio documents the projects I build and the progress I make
-      along the way.
-    </p>
-  </div>
-</section>
+        <div class="about-content">
+          <p>
+            I'm a Computer Science student working toward a career in software
+            development. I'm building my skills through coursework and hands-on
+            projects, with a growing focus on application development and
+            backend engineering.
+          </p>
+          <p>
+            Before pursuing software development, I gained professional
+            experience in technical support, troubleshooting devices, and
+            helping people solve technology-related problems. That experience
+            strengthened my problem-solving skills and taught me to approach
+            challenges methodically.
+          </p>
+          <p>
+            I'm particularly interested in software engineering, web
+            development, databases, and understanding how applications work
+            behind the scenes. This portfolio documents the projects I build and
+            the progress I make along the way.
+          </p>
+        </div>
+      </section>
 
       <section class="section" id="projects">
         <div class="section-heading">
           <span class="section-label">02 / SELECTED WORK</span>
           <h2>Selected Projects & Coursework.</h2>
           <p class="section-subtitle">
-            A collection of projects, coursework, and hands-on development experience.
+            A collection of projects, coursework, and hands-on development
+            experience.
           </p>
         </div>
 
@@ -232,97 +253,96 @@ const projects = [
       </section>
 
       <section class="section" id="skills">
-  <div class="section-heading">
-    <span class="section-label">03 / TECHNICAL SKILLS</span>
-    <h2>Tools of the trade.</h2>
-    <p class="section-subtitle">
-      Technologies I've worked with through coursework and hands-on projects.
-    </p>
-  </div>
+        <div class="section-heading">
+          <span class="section-label">03 / TECHNICAL SKILLS</span>
+          <h2>Tools of the trade.</h2>
+          <p class="section-subtitle">
+            Technologies I've worked with through coursework and hands-on
+            projects.
+          </p>
+        </div>
 
-  <div class="skills-grid">
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      JavaScript
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      TypeScript
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      Java
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      Python
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      SQL
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      Angular
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      MySQL
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      Git & GitHub
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      GitLab
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      Linux
-    </div>
-    <div class="skill-item">
-      <span class="skill-icon">✳</span>
-      HTML & CSS
-    </div>
-  </div>
-</section>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            JavaScript
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            TypeScript
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            Java
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            Python
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            SQL
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            Angular
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            MySQL
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            Git & GitHub
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            GitLab
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            Linux
+          </div>
+          <div class="skill-item">
+            <span class="skill-icon">✳</span>
+            HTML & CSS
+          </div>
+        </div>
+      </section>
 
-      
-    <section class="contact-section" id="contact">
-      <span class="section-label">04 / GET IN TOUCH</span>
-      <h2>Let's build something.</h2>
-      <p>
-        I'm currently pursuing opportunities in software development
-        and looking to connect with developers, collaborate on projects,
-        and explore internship opportunities.
-      </p>
+      <section class="contact-section" id="contact">
+        <span class="section-label">04 / GET IN TOUCH</span>
+        <h2>Let's build something.</h2>
+        <p>
+          I'm currently pursuing opportunities in software development and
+          looking to connect with developers, collaborate on projects, and
+          explore internship opportunities.
+        </p>
 
-      <div class="contact-links">
-        <a href="mailto:justin.rob512@gmail.com" class="button-primary">
-          Email Me ↗
-        </a>
+        <div class="contact-links">
+          <a href="mailto:justin.rob512@gmail.com" class="button-primary">
+            Email Me ↗
+          </a>
 
-        <a
-          href="https://github.com/18jrob"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="button-primary"
-        >
-          GitHub ↗
-        </a>
+          <a
+            href="https://github.com/18jrob"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button-primary"
+          >
+            GitHub ↗
+          </a>
 
-        <a
-          href="https://www.linkedin.com/in/justin-robinson-a3a953287/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="button-primary"
-        >
-          LinkedIn ↗
-        </a>
-      </div>
-    </section>
-
+          <a
+            href="https://www.linkedin.com/in/justin-robinson-a3a953287/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button-primary"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -347,7 +367,12 @@ const projects = [
     margin: 0;
     background: #0b0e14;
     color: #e8edf5;
-    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family:
+      Inter,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
     line-height: 1.7;
   }
 
@@ -652,7 +677,7 @@ const projects = [
     line-height: 1.8;
   }
 
-    .project-techs {
+  .project-techs {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
@@ -687,24 +712,24 @@ const projects = [
   }
 
   .project-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
 
-.project-github {
-  color: #75aaff;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  transition: color 0.2s;
-}
+  .project-github {
+    color: #75aaff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+  }
 
-.project-github:hover {
-  color: #ffffff;
-}
+  .project-github:hover {
+    color: #ffffff;
+  }
 
   .skills-grid {
     display: grid;
