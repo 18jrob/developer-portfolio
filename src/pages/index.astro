@@ -18,6 +18,7 @@ const projects = [
     technologies: ["Angular", "TypeScript", "Java 21", "Spring Boot", "MySQL"],
     status: "ACTIVE DEVELOPMENT",
     github: "https://github.com/18jrob/device-repair-service-tracker",
+    liveDemo: "https://device-repair-service-tracker.vercel.app/",
   },
 
   {
@@ -236,16 +237,29 @@ const projects = [
               <div class="project-footer">
                 <span>{project.status}</span>
 
-                {project.github && (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-github"
-                  >
-                    View Source ↗
-                  </a>
-                )}
+                <div class="project-links">
+                  {project.liveDemo && (
+                    <a
+                      href={project.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="project-github"
+                    >
+                      Live Demo ↗
+                    </a>
+                  )}
+
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="project-github"
+                    >
+                      View Source ↗
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}
@@ -717,6 +731,13 @@ const projects = [
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
+  }
+
+  .project-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
   }
 
   .project-github {
